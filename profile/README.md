@@ -9,6 +9,8 @@ Eldia réunit des développeurs de République démocratique du Congo. Ses membr
 
 *Eldia is a community of developers from DR Congo, building web and mobile apps for schools, commerce and everyday services.*
 
+**[Rejoindre notre serveur Discord](https://discord.gg/ryB8wzGAtc)** pour poser une question, montrer un projet ou faire connaissance.
+
 ## Réalisations
 
 <a href="https://parentecole.web.app"><img align="right" width="380" src="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/parentecole.webp" alt="ParentEcole : la journée d&#x27;école de l&#x27;enfant sur le téléphone des parents"></a>

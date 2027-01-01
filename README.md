@@ -13,3 +13,5 @@ Ce dépôt règle ce qui s'affiche sur la page d'[Eldia Community](https://githu
 Un dépôt qui a son propre guide ou ses propres modèles garde les siens.
 
 Pour ajouter un projet, ouvrez une issue avec son nom, une phrase, un lien et une capture.
+
+Une question ? Rejoignez [notre serveur Discord](https://discord.gg/ryB8wzGAtc).
