@@ -1,54 +1,92 @@
 <p>
 <picture>
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/banniere-mobile.svg">
-  <img src="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/banniere.svg" width="100%" alt="Eldia Community. On code, on partage, on apprend ensemble.">
+  <img src="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/banniere.svg" width="100%" alt="Eldia Community. Des logiciels utiles, conçus en RDC.">
 </picture>
 </p>
 
-Eldia est une communauté de développeurs de RDC. On apprend en construisant de vrais projets, et le code est public : tu peux le lire, le tester, le corriger ou proposer mieux.
+Eldia réunit des développeurs de République démocratique du Congo. Ses membres conçoivent des applications web et mobiles pour l'école, le commerce et les services du quotidien.
 
-*Eldia is a community of developers from DR Congo. Issues and pull requests are welcome in French or English.*
+*Eldia is a community of developers from DR Congo, building web and mobile apps for schools, commerce and everyday services.*
 
-## Nos projets
+## Réalisations
 
-<a href="https://github.com/Eldia-Community/Tokimi"><img align="right" width="380" src="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/tokimy.webp" alt="Un bureau Linux avec Tokimy : le sommet d'une montagne passe devant l'heure, entre la météo et l'état du système"></a>
+<a href="https://parentecole.web.app"><img align="right" width="380" src="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/parentecole.webp" alt="ParentEcole : la journée d&#x27;école de l&#x27;enfant sur le téléphone des parents"></a>
 
-### Tokimy
+### ParentEcole
 
-Des horloges et des widgets pour le bureau Linux Hyprland. Le sujet de ton fond d'écran passe devant l'heure, comme sur l'écran verrouillé d'un téléphone, et tout se règle à la souris.
+L'appel, les notes, les devoirs, les frais et les réunions : ce que l'école inscrit s'affiche aussitôt sur le téléphone des parents. Disponible sur le web et le Microsoft Store.
 
-`QML` `Python` `GPL-3.0`
+`React` `TypeScript` `Firebase`
 
-**[Voir le projet](https://github.com/Eldia-Community/Tokimi)** · [Installer](https://github.com/Eldia-Community/Tokimi/blob/main/README.fr.md#installer)<br clear="all">
+**[Voir le site](https://parentecole.web.app)** · par [atheon006](https://github.com/atheon006)<br clear="all">
 
-<a href="https://github.com/Eldia-Community/roque"><img align="right" width="380" src="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/roque.webp" alt="Roque : un échiquier Chess.com et la liste des robots à affronter"></a>
+<a href="https://kimy-vitrine.vercel.app"><img align="right" width="380" src="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/kimy.webp" alt="Kimy : place de marché de boutiques vérifiées, avec paiement mobile"></a>
 
-### Roque
+### Kimy
 
-Chess.com dans sa propre fenêtre sous Linux, sans navigateur embarqué : l'appli pèse 1,4 Mo. Les publicités sont bloquées, et ton statut Discord montre la partie en cours.
+Une place de marché pour acheter, réserver et louer auprès de boutiques vérifiées. Paiement par M-Pesa, Airtel Money, Orange Money ou à la livraison ; le vendeur n'est payé qu'une fois le colis remis.
 
-`Rust` `WebKitGTK` `MIT`
+`React` `TypeScript` `PostgreSQL`
 
-**[Voir le projet](https://github.com/Eldia-Community/roque)** · [Télécharger](https://github.com/atheon006/roque/releases)<br clear="all">
+**[Voir le site](https://kimy-vitrine.vercel.app)** · par [Iro007](https://github.com/iro007dev)<br clear="all">
 
-<a href="https://apocalips.vercel.app"><img align="right" width="380" src="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/apocalips.webp" alt="Apocalips : un soldat affronte un ennemi sur un pont en ruine, sous la lune"></a>
+<a href="https://xera1.xyz"><img align="right" width="380" src="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/xera1.webp" alt="XERA1 : la plateforme où les créateurs prouvent ce qu&#x27;ils construisent"></a>
 
-### Apocalips
+### XERA1
 
-An 2087. Les machines ont tout rasé et ton unité a disparu. Un jeu de plateforme 2D gratuit, avec 12 niveaux, un mode Survie et deux fins, pour Android, PC, Mac, Linux et le navigateur.
+Développeurs et créateurs y documentent leurs projets jour après jour et se font connaître par leurs preuves d'avancement. Sur le web et Android.
 
-`Godot` `GDScript`
+`React` `TypeScript` `Supabase`
 
-**[Jouer dans le navigateur](https://apocalips.vercel.app/jouer/)** · [Télécharger](https://apocalips.vercel.app) · [Voir le code](https://github.com/Eldia-Community/apocalips)<br clear="all">
+**[Voir le site](https://xera1.xyz)** · par l'équipe XERA1, avec [atheon006](https://github.com/atheon006)<br clear="all">
+
+<a href="https://objetsperdus.online"><img align="right" width="380" src="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/objets-perdus.webp" alt="Objets perdus : des étiquettes QR pour retrouver ses affaires"></a>
+
+### Objets perdus
+
+Des étiquettes QR à coller sur ses affaires. La personne qui retrouve un objet contacte son propriétaire en un scan, et les coordonnées restent masquées par défaut.
+
+`React` `Firebase`
+
+**[Voir le site](https://objetsperdus.online)** · cofondé par [atheon006](https://github.com/atheon006)<br clear="all">
+
+<p align="center">
+<a href="https://readykalonda.vercel.app/projects/atlas"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/mobile/atlas.webp 3x"><source srcset="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/atlas.webp 3x"><img src="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/atlas.webp" alt="ATLAS, marketplace de Goma, par atheon006"></picture></a>
+<a href="https://iro007dev.github.io/#zunga"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/mobile/zunga.webp 3x"><source srcset="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/zunga.webp 3x"><img src="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/zunga.webp" alt="Zunga, tontines sans disputes, par Iro007"></picture></a>
+<a href="https://gomarche.vercel.app"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/mobile/gomarche.webp 3x"><source srcset="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/gomarche.webp 3x"><img src="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/gomarche.webp" alt="Gomarché, supermarché en ligne, par Phan-1006"></picture></a>
+<a href="https://copa-ecole.web.app"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/mobile/edutrack.webp 3x"><source srcset="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/edutrack.webp 3x"><img src="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/edutrack.webp" alt="EduTrack, gestion scolaire, par atheon006"></picture></a>
+<a href="https://smash-flame.vercel.app"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/mobile/maison-smash.webp 3x"><source srcset="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/maison-smash.webp 3x"><img src="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/maison-smash.webp" alt="Maison Smash, commande de repas en ligne, par Phan-1006"></picture></a>
+<a href="https://university-black-five.vercel.app"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/mobile/universite-lumiere.webp 3x"><source srcset="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/universite-lumiere.webp 3x"><img src="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/universite-lumiere.webp" alt="Université Lumière, site vitrine pour un concours de l&#x27;ISIG Goma, par Dannycode7"></picture></a>
+</p>
+
+Le code de ces projets n'est pas publié ici. Objectif, technologies et statut de chacun : **[voir toutes les fiches](https://github.com/Eldia-Community/.github/blob/main/REALISATIONS.md)**.
+
+## Logiciels libres, jeux et création
+
+<p align="center">
+<a href="https://github.com/Eldia-Community/Tokimi"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/mobile/tokimy.webp 3x"><source srcset="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/tokimy.webp 3x"><img src="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/tokimy.webp" alt="Tokimy, widgets de bureau Linux, par Iro007 et atheon006"></picture></a>
+<a href="https://github.com/Eldia-Community/roque"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/mobile/roque.webp 3x"><source srcset="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/roque.webp 3x"><img src="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/roque.webp" alt="Roque, Chess.com sous Linux, par atheon006"></picture></a>
+<a href="https://iro007dev.github.io/#hibiki"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/mobile/hibiki.webp 3x"><source srcset="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/hibiki.webp 3x"><img src="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/hibiki.webp" alt="Hibiki, lecteur de musique Linux, par Iro007"></picture></a>
+<a href="https://osselet.vercel.app"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/mobile/osselet.webp 3x"><source srcset="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/osselet.webp 3x"><img src="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/osselet.webp" alt="Osselet, studio d&#x27;animation 2D, par Iro007"></picture></a>
+<a href="https://estory-lecture.vercel.app"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/mobile/estory.webp 3x"><source srcset="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/estory.webp 3x"><img src="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/estory.webp" alt="Estory, mangas, BD et romans, par Iro007"></picture></a>
+<a href="https://kitty-goma.vercel.app"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/mobile/kitty.webp 3x"><source srcset="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/kitty.webp 3x"><img src="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/kitty.webp" alt="Kitty, messagerie et appels, par Iro007"></picture></a>
+<a href="https://iro007dev.github.io/#young-mangaka"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/mobile/young-mangaka.webp 3x"><source srcset="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/young-mangaka.webp 3x"><img src="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/young-mangaka.webp" alt="Young Mangaka, publier ses mangas, par Iro007"></picture></a>
+<a href="https://github.com/apexinfinity243/Arcane-Ops"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/mobile/arcane-ops.webp 3x"><source srcset="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/arcane-ops.webp 3x"><img src="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/arcane-ops.webp" alt="Arcane-Ops, messagerie mobile, par apexinfinity243"></picture></a>
+<a href="https://lequipage.vercel.app"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/mobile/equipage.webp 3x"><source srcset="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/equipage.webp 3x"><img src="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/equipage.webp" alt="L&#x27;Équipage, jeux et agenda anime, par atheon006"></picture></a>
+<a href="https://apocalips.vercel.app"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/mobile/apocalips.webp 3x"><source srcset="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/apocalips.webp 3x"><img src="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/apocalips.webp" alt="Apocalips, jeu de plateforme 2D, par Iro007"></picture></a>
+<a href="https://orojackson602.github.io/echecs/"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/mobile/echecs.webp 3x"><source srcset="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/echecs.webp 3x"><img src="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/echecs.webp" alt="Échecs, seul ou à deux, par orojackson602"></picture></a>
+<a href="https://dannycode7.github.io/sang-froid/"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/mobile/sang-froid.webp 3x"><source srcset="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/sang-froid.webp 3x"><img src="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/sang-froid.webp" alt="Sang-froid, jeux de réflexion, par Dannycode7"></picture></a>
+</p>
 
 ## Participer
 
-1. Choisis un projet et lis son README.
-2. Ouvre une issue pour dire ce que tu veux faire.
-3. Fais un fork, crée une branche et envoie ta pull request.
+1. Choisissez un projet au code ouvert : [Tokimy](https://github.com/Eldia-Community/Tokimi), [Roque](https://github.com/Eldia-Community/roque) ou [Apocalips](https://github.com/Eldia-Community/apocalips).
+2. Ouvrez une issue pour dire ce que vous voulez faire.
+3. Faites un fork, créez une branche et envoyez votre pull request.
 
-Pas besoin d'être membre, ni même d'écrire du code : un bug bien décrit, une traduction ou un test sur ta machine aident aussi. Tout est expliqué dans le [guide de contribution](https://github.com/Eldia-Community/.github/blob/main/CONTRIBUTING.md).
+Un bug bien décrit, une traduction ou un test sur votre machine comptent autant que du code. Tout est expliqué dans le [guide de contribution](https://github.com/Eldia-Community/.github/blob/main/CONTRIBUTING.md). *Contributions are welcome in French or English.*
 
-## Une idée utile en RDC ?
+## Un besoin en RDC ?
 
-Coupures de courant, transport, examens, petits commerces : si un logiciel peut régler un problème que tu vois tous les jours, [raconte-le-nous](https://github.com/Eldia-Community/.github/issues/new?template=idee.yml).
+Coupures de courant, transport, examens, petits commerces : si un logiciel peut régler un problème que vous rencontrez tous les jours, [décrivez-le ici](https://github.com/Eldia-Community/.github/issues/new?template=idee.yml).
