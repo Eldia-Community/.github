@@ -101,7 +101,6 @@ Site vitrine d'une université, conçu pour le concours de sites web de l'ISIG G
 | [Tokimy](https://github.com/Eldia-Community/Tokimi) | Horloges et widgets pour le bureau Linux Hyprland, avec effet de profondeur. Licence GPL-3.0. | Iro007, atheon006 |
 | [Roque](https://github.com/Eldia-Community/roque) | Chess.com dans sa propre fenêtre sous Linux, avec le statut Discord. Licence MIT. | atheon006 |
 | [Hibiki](https://iro007dev.github.io/#hibiki) | Lecteur de musique hors ligne pour Linux, avec paroles synchronisées. Licence GPL-3.0. | Iro007 |
-| [Osselet](https://osselet.vercel.app) | Studio d'animation 2D dans le navigateur : personnages à os, dessin image par image, export vidéo et GIF. | Iro007 |
 | [Estory](https://estory-lecture.vercel.app) | Lire et publier des mangas, des BD et des romans, chapitre par chapitre. Catalogue en cours de remplissage. | Iro007 |
 | [Kitty](https://kitty-goma.vercel.app) | Messagerie : groupes, vocaux, appels audio et vidéo. Version de test. | Iro007 |
 | [Young Mangaka](https://iro007dev.github.io/#young-mangaka) | Plateforme où de jeunes auteurs publient leurs mangas. Projet d'école. | Iro007 |
