@@ -6,7 +6,7 @@ body:
     id: probleme
     attributes:
       label: Que se passe-t-il ? · What happens?
-      description: Ce que tu vois, et ce que tu attendais. · What you see, and what you expected.
+      description: Ce que vous voyez, et ce que vous attendiez. · What you see, and what you expected.
     validations:
       required: true
   - type: textarea
@@ -28,4 +28,4 @@ body:
     id: captures
     attributes:
       label: Captures ou journal · Screenshots or logs
-      description: Enlève d'abord les mots de passe, les clés et les données personnelles. · Remove passwords, keys and personal data first.
+      description: Enlevez d'abord les mots de passe, les clés et les données personnelles. · Remove passwords, keys and personal data first.

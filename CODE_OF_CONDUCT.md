@@ -2,14 +2,14 @@
 
 Eldia réunit des personnes de niveaux, de villes et de parcours différents. Ces règles valent partout où la communauté échange : sur GitHub, sur Discord et ailleurs.
 
-## Ce qu'on attend de chacun
+## Ce qui est attendu de chacun
 
-- Parle aux autres avec respect, surtout quand tu n'es pas d'accord.
-- Critique le code, jamais la personne.
-- Laisse chacun poser ses questions, même les plus simples.
-- Cite l'auteur quand tu reprends du code, une image ou une idée, et respecte sa licence.
+- Parler aux autres avec respect, surtout en cas de désaccord.
+- Critiquer le code, jamais la personne.
+- Laisser chacun poser ses questions, même les plus simples.
+- Citer l'auteur d'un code, d'une image ou d'une idée que l'on reprend, et respecter sa licence.
 
-## Ce qu'on refuse
+## Ce qui est refusé
 
 - Les insultes, le harcèlement et les avances non désirées.
 - Les attaques contre l'origine, la langue, la religion, le genre, l'orientation sexuelle, le handicap ou l'apparence.
@@ -18,8 +18,8 @@ Eldia réunit des personnes de niveaux, de villes et de parcours différents. Ce
 
 ## En cas de problème
 
-Préviens un responsable d'Eldia, en privé si tu préfères. Ton nom ne sera pas partagé sans ton accord.
+Prévenez un responsable d'Eldia, en privé si vous préférez. Votre nom ne sera pas partagé sans votre accord.
 
 Selon la gravité, la réponse va du simple rappel à l'exclusion, en passant par la suppression du message.
 
-Sur GitHub, tu peux aussi ouvrir le menu du message concerné et choisir « Report content ».
+Sur GitHub, vous pouvez aussi ouvrir le menu du message concerné et choisir « Report content ».
