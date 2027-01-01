@@ -1,0 +1,24 @@
+name: Proposer une idée · Suggest an idea
+description: Une amélioration ou un nouveau projet. · An improvement or a new project.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: probleme
+    attributes:
+      label: Quel problème veux-tu régler ? · What problem would it solve?
+      description: Qui le rencontre, et comment font ces personnes aujourd'hui ? · Who has it, and how do they manage today?
+    validations:
+      required: true
+  - type: textarea
+    id: idee
+    attributes:
+      label: Ton idée · Your idea
+    validations:
+      required: true
+  - type: dropdown
+    id: aide
+    attributes:
+      label: Veux-tu y participer ? · Would you like to help build it?
+      options:
+        - Oui · Yes
+        - Pas maintenant · Not now
