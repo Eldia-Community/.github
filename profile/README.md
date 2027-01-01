@@ -39,7 +39,7 @@ Développeurs et créateurs y documentent leurs projets jour après jour et se f
 
 `React` `TypeScript` `Supabase`
 
-**[Voir le site](https://xera1.xyz)** · par l'équipe XERA1, avec [atheon006](https://github.com/atheon006)<br clear="all">
+**[Voir le site](https://xera1.xyz)** · par l'équipe XERA1, dont [GIBRILmadak](https://github.com/GIBRILmadak), [Phan-1006](https://github.com/Phan-1006) et [atheon006](https://github.com/atheon006)<br clear="all">
 
 <a href="https://objetsperdus.online"><img align="right" width="380" src="https://raw.githubusercontent.com/Eldia-Community/.github/main/profile/assets/realisations/objets-perdus.webp" alt="Objets perdus : des étiquettes QR pour retrouver ses affaires"></a>
 

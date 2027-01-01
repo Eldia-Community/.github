@@ -28,7 +28,7 @@ Plateforme où développeurs, étudiants et créateurs documentent leurs projets
 
 - **Statut** : en ligne, web et Android
 - **Technologies** : React, TypeScript, Supabase, Capacitor
-- **Par** : l'équipe XERA1, avec [atheon006](https://github.com/atheon006)
+- **Par** : l'équipe XERA1, dont [GIBRILmadak](https://github.com/GIBRILmadak), [Phan-1006](https://github.com/Phan-1006) et [atheon006](https://github.com/atheon006)
 - **Lien** : [xera1.xyz](https://xera1.xyz)
 
 ### Objets perdus
