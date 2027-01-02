@@ -85,6 +85,15 @@ Commande de burgers, de pizzas et de poulet en ligne à Goma, avec paiement Mobi
 - **Par** : [Phan-1006](https://github.com/Phan-1006)
 - **Lien** : [smash-flame.vercel.app](https://smash-flame.vercel.app)
 
+### Digloshop
+
+Boutique de mode à Kinshasa. On choisit ses pièces ou on compose sa tenue en ligne, puis la commande part sur WhatsApp avec les articles, les tailles et le total.
+
+- **Statut** : en ligne
+- **Technologies** : Next.js
+- **Par** : [Dannycode7](https://github.com/Dannycode7)
+- **Lien** : [digloshop.netlify.app](https://digloshop.netlify.app)
+
 ### Université Lumière
 
 Site vitrine d'une université, conçu pour le concours de sites web de l'ISIG Goma : formations, vie étudiante et inscription.
@@ -108,7 +117,6 @@ Site vitrine d'une université, conçu pour le concours de sites web de l'ISIG G
 | [L'Équipage](https://lequipage.vercel.app) | Jeux, blind tests et agenda anime, seul ou entre amis. | atheon006 |
 | [Apocalips](https://apocalips.vercel.app) | Jeu de plateforme 2D post-apocalyptique, sur PC, Android et navigateur. | Iro007 |
 | [Échecs](https://orojackson602.github.io/echecs/) | Jeu d'échecs dans le navigateur, contre l'ordinateur ou à deux. | orojackson602 |
-| [Sang-froid](https://dannycode7.github.io/sang-froid/) | Terrain d'entraînement : échecs, football, duels et scènes sous pression. | Dannycode7 |
 
 ## Ajouter un projet
 
